@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="mn">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Тэнцвэр — уламжлалт мэдлэг, орчин үеийн амьдралын хэв маягийг холбосон Монголын wellness платформ.">
+  <meta name="theme-color" content="#203d2d">
+  <title>Тэнцвэр — Өөрийн хэмнэлээ ол.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Тэнцвэр нүүр хуудас">
+      <img src="assets/tenzver-logo.png" alt="" class="brand-mark">
+      <span>тэнцвэр<span class="brand-dot">.</span></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Цэс нээх" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" data-i18n="navHome">Нүүр</a>
+      <a href="#elements" data-i18n="navElements">Гурван ойлголт</a>
+      <a href="#discover" data-i18n="navDiscover">Өөрийгөө таних</a>
+      <a href="#journal" data-i18n="navJournal">Мэдлэгийн сан</a>
+      <button class="lang-switch" id="langSwitch" type="button">EN</button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">УХААЛАГ АМЬДРАЛ · УЛАМЖЛАЛТ МЭДЛЭГ</p>
+        <h1 data-i18n="heroTitle">Өөрийн<br><em>хэмнэлээ</em> ол.</h1>
+        <p class="hero-lead" data-i18n="heroLead">Өөрийгөө таньж, өдөр тутмын амьдралдаа илүү зохицолтой хэмнэлийг бий болгох аяллаа эндээс эхлүүлээрэй.</p>
+        <a class="button button-light" href="#discover"><span data-i18n="heroButton">Өөрийгөө таних</span><span aria-hidden="true">↗</span></a>
+        <p class="hero-note" data-i18n="heroNote">Уламжлалт ойлголтыг орчин үеийн амьдралтай холбов.</p>
+      </div>
+      <div class="hero-art" aria-label="Байгалийн намуун дүрслэл">
+        <div class="sun"></div>
+        <div class="mountain mountain-back"></div>
+        <div class="mountain mountain-front"></div>
+        <div class="horizon"></div>
+        <span class="art-caption">FIND YOUR BALANCE</span>
+      </div>
+    </section>
+
+    <section class="intro section-wrap">
+      <p class="eyebrow" data-i18n="introEyebrow">ТЭНЦВЭРИЙН ТУХАЙ</p>
+      <h2 data-i18n="introTitle">Тэнцвэр бол төгс байх тухай биш.<br><em>Өөрийгөө ойлгох</em> тухай.</h2>
+      <p class="section-description" data-i18n="introText">Тэнцвэр нь Монгол хэрэглэгчдэд уламжлалт мэдлэгийн ойлголтуудыг танилцуулж, хооллолт, амьдралын хэв маяг болон өөрийгөө танин мэдэхэд туслах мэдээллийн платформ юм.</p>
+    </section>
+
+    <section class="elements-section" id="elements">
+      <div class="section-wrap">
+        <div class="section-heading">
+          <div><p class="eyebrow" data-i18n="elementsEyebrow">ГУРВАН ОЙЛГОЛТ</p><h2 data-i18n="elementsTitle">Өөр өөр чанар.<br><em>Нэгэн зохицол.</em></h2></div>
+          <p data-i18n="elementsLead">Уламжлалт анагаах ухаанд хэрэглэгддэг Хий, Шар, Бадганы тухай суурь ойлголттой танилцаарай.</p>
+        </div>
+        <div class="element-grid">
+          <article class="element-card wind"><span class="element-number">01</span><div class="element-symbol">〰</div><h3 data-i18n="windTitle">Хий</h3><p data-i18n="windText">Хөдөлгөөн, урсгал, идэвхийг бэлгэдэх уламжлалт ойлголт.</p><span class="element-en">WIND · MOVEMENT</span></article>
+          <article class="element-card fire"><span class="element-number">02</span><div class="element-symbol">◒</div><h3 data-i18n="fireTitle">Шар</h3><p data-i18n="fireText">Дулаан, хувирал, боловсруулалттай холбон тайлбарладаг ойлголт.</p><span class="element-en">FIRE · TRANSFORMATION</span></article>
+          <article class="element-card earth"><span class="element-number">03</span><div class="element-symbol">⌁</div><h3 data-i18n="earthTitle">Бадган</h3><p data-i18n="earthText">Тогтвортой байдал, бүтэц, чийглэг чанартай холбон тайлбарладаг ойлголт.</p><span class="element-en">EARTH · STABILITY</span></article>
+        </div>
+        <p class="disclaimer" data-i18n="elementDisclaimer">Эдгээр нь уламжлалт ойлголтын ерөнхий танилцуулга бөгөөд оношилгоо, эмчилгээний зөвлөгөө биш.</p>
+      </div>
+    </section>
+
+    <section class="discover section-wrap" id="discover">
+      <div class="discover-panel">
+        <div>
+          <p class="eyebrow eyebrow-light" data-i18n="discoverEyebrow">ӨӨРИЙГӨӨ ТАНИН МЭДЭХҮЙ</p>
+          <h2 data-i18n="discoverTitle">Таны өдөр тутмын<br><em>хэмнэл ямар вэ?</em></h2>
+          <p data-i18n="discoverText">Уламжлалт ойлголтуудын талаар боловсролын зорилготой богино асуулга удахгүй энд нээгдэнэ.</p>
+        </div>
+        <div class="discover-side"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><span>∞</span><small>YOUR RHYTHM<br>YOUR BALANCE</small></div>
+        <a class="button button-light" href="mailto:hello@tenzver.mn?subject=Тэнцвэр%20асуулгын%20мэдээлэл" data-i18n="notifyButton">Шинэчлэл авах ↗</a>
+      </div>
+    </section>
+
+    <section class="journal-section section-wrap" id="journal">
+      <div class="section-heading">
+        <div><p class="eyebrow" data-i18n="journalEyebrow">МЭДЛЭГИЙН САН</p><h2 data-i18n="journalTitle">Мэдлэгээс эхэлсэн<br><em>өөрчлөлт.</em></h2></div>
+        <p data-i18n="journalLead">Хооллолт, амьдралын хэв маяг, уламжлалт мэдлэгийн тухай нийтлэлүүд энд нэмэгдэнэ.</p>
+      </div>
+      <div class="journal-grid">
+        <article class="journal-card"><div class="journal-art journal-art-one">01</div><p class="card-category" data-i18n="journalCatOne">ХООЛЛОЛТ</p><h3 data-i18n="journalOne">Өдөр тутмын хооллолтоо ойлгох нь</h3><span data-i18n="comingSoon">Удахгүй нийтлэгдэнэ</span></article>
+        <article class="journal-card"><div class="journal-art journal-art-two">02</div><p class="card-category" data-i18n="journalCatTwo">АМЬДРАЛЫН ХЭВ МАЯГ</p><h3 data-i18n="journalTwo">Өөрт тохирох амралтын хэмнэл</h3><span data-i18n="comingSoon">Удахгүй нийтлэгдэнэ</span></article>
+        <article class="journal-card"><div class="journal-art journal-art-three">03</div><p class="card-category" data-i18n="journalCatThree">УУЛАМЖЛАЛТ МЭДЛЭГ</p><h3 data-i18n="journalThree">Хий, Шар, Бадган гэж юу вэ?</h3><span data-i18n="comingSoon">Удахгүй нийтлэгдэнэ</span></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top"><a class="brand brand-footer" href="#home"><img src="assets/tenzver-logo.png" alt=""><span>тэнцвэр<span class="brand-dot">.</span></span></a><p data-i18n="footerLine">Өөрийн хэмнэлээ ол.</p><a href="#home" class="back-top" data-i18n="backTop">ДЭЭШ БУЦАХ ↑</a></div>
+    <div class="footer-bottom"><span>© <span id="year"></span> TENZVER</span><span data-i18n="footerDisclaimer">Мэдээлэл нь боловсролын зорилготой; эмнэлгийн зөвлөгөөг орлохгүй.</span><a href="mailto:hello@tenzver.mn">CONTACT</a></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
